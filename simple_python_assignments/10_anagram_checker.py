@@ -1,4 +1,4 @@
-# Even's Anagram Checker
+# Anagram Checker
 
 # This asks the user for two strings
 # The replace removes the spaces and the .lower() makes all of the

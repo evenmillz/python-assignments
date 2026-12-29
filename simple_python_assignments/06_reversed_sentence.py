@@ -1,4 +1,4 @@
-# Even's Sentence Reversal
+# Sentence Reversal
 
 # Ask User for a sentence
 # .strip() removes extra spaces from the beginning and the end, making

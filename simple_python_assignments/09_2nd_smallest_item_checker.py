@@ -1,4 +1,4 @@
-# Even's 2nd Smallest item finder
+# 2nd Smallest item finder
 
 # Alright, once again, we need to get the user input
 # This is where the user is asked for numbers, and the .strip()

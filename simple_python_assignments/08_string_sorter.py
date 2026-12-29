@@ -1,4 +1,4 @@
-# Even's String Sorter
+# String Sorter
 
 # Get the input from the user to obtain the strings the program can sort
 #.split() breaks the input into a list of words

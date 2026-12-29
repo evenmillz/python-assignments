@@ -1,4 +1,4 @@
-# Even's Pangram Checker
+# Pangram Checker
 
 # STEP 1
 # This asks the user for a sentence

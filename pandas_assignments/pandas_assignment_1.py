@@ -1,7 +1,8 @@
+import os
 import pandas as pd
 
 # Load the data from the CSV file
-data = pd.read_csv(r'C:\Users\evenrichardson\dev\Python_Assisgnments\pandas_assignments\data\grades.csv')
+data = pd.read_csv(os.path.join(os.path.dirname(__file__), 'data', 'grades.csv'))
 
 # Calculate the average grade for each student
 average_grades = data.groupby('Student Name')['Grade'].mean()

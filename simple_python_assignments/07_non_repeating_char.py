@@ -1,4 +1,4 @@
-# Even's Non-Repeated Char
+# Non-Repeated Char
 
 # Ask the user for a string
 # .strip removes the extra spaces from the beginning and the end, making sure
